@@ -6,13 +6,13 @@ const HIGHLIGHTS = [
     icon: <HiCodeBracket />,
     title: 'Backend that stays up',
     text:
-      'FastAPI services on PostgreSQL and Redis, multi-tenant from day one. JWT/2FA, rate limiting, 250+ tests gating every merge and Sentry on the other end.',
+      'FastAPI services on PostgreSQL and Redis, multi-tenant from day one. JWT/2FA, rate limiting, 21,000+ tests run before every merge and Sentry on the other end.',
   },
   {
     icon: <HiSparkles />,
-    title: 'Spom Bridge — shipped and operated solo',
+    title: 'Spom Solutions — products shipped and operated',
     text:
-      'A multi-tenant e-invoicing SaaS I architected, built and still run: 40+ domain modules, real customers, real money moving through it.',
+      'Spom Bridge (multi-tenant e-invoicing SaaS, 40+ modules, real money moving through it), Cuadra (an unattended tax-portal agent for accounting firms) and Duplicate, a client app on web and iOS.',
   },
   {
     icon: <HiCpuChip />,
@@ -24,15 +24,15 @@ const HIGHLIGHTS = [
     icon: <HiBolt />,
     title: 'LLMs where they actually pay off',
     text:
-      'Document AI and OCR layered with an LLM to turn messy pharma paperwork into clean structured JSON — cutting operational time by up to 70%.',
+      'Agents that work alone and say when they fail, plus Document AI and OCR with an LLM layer that cut operational time by up to 70% at a pharma distributor.',
   },
 ];
 
 const STATS = [
-  { value: 'Spom', label: 'Multi-tenant SaaS, built & operated solo' },
+  { value: '3', label: 'Products in production at Spom Solutions' },
   { value: '40+', label: 'Domain modules in production' },
-  { value: '70%', label: 'Ops time reduced at Scienza' },
-  { value: '250+', label: 'Automated tests gating CI' },
+  { value: '4,479', label: 'Invoices authorized through Spom Bridge' },
+  { value: '21k+', label: 'Automated tests run before every merge' },
 ];
 
 const AboutMe = () => {
@@ -75,13 +75,18 @@ const AboutMe = () => {
             </p>
 
             <p className="mt-4 text-slate-400 leading-relaxed">
-              In parallel I lead{' '}
-              <span className="text-slate-200 font-medium">automation &amp; AI at Scienza Argentina</span>,
-              where I rebuilt the pharma document-reception pipeline with Document AI, OCR and an
-              LLM layer. Before that I was a Functional Analyst at{' '}
+              Today I work full time on{' '}
+              <span className="text-slate-200 font-medium">Spom Solutions</span>: Spom Bridge,{' '}
+              <span className="text-slate-200 font-medium">Cuadra</span> (an agent that prepares the
+              VAT books of an accounting firm&apos;s whole portfolio straight from the tax portal) and{' '}
+              <span className="text-slate-200 font-medium">Duplicate</span>, a web and iOS app we
+              built for a client. Before that I led automation &amp; AI at{' '}
+              <span className="text-slate-200 font-medium">Scienza Argentina</span>, rebuilding the
+              pharma document-reception pipeline with Document AI, OCR and an LLM layer, and I was a
+              Functional Analyst at{' '}
               <span className="text-slate-200 font-medium">Whirlpool</span>, which is where I
               learned to ask what the business actually needs before writing anything. I work with
-              coding agents daily — with the tests, CI and review discipline that makes that safe.
+              coding agents daily — with the tests and review discipline that makes that safe.
             </p>
 
             <p className="mt-4 text-slate-400 leading-relaxed">

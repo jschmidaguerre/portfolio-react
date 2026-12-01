@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Juan Segundo Schmid Aguerre — CV</title>
+<style>
+@page { size: A4; margin: 11mm 13mm; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 8.7pt; line-height: 1.27; color: #1a1f2b; margin: 0; }
+h1 { font-size: 18pt; margin: 0; letter-spacing: -0.2px; }
+.role { font-size: 11pt; color: #0e7490; font-weight: 600; margin: 1px 0 3px; }
+.contact { color: #475569; font-size: 8.4pt; }
+h2 { font-size: 9.4pt; text-transform: uppercase; letter-spacing: 1px; color: #0e7490; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; margin: 7px 0 3px; }
+.job { margin-bottom: 5px; }
+.head { display: flex; justify-content: space-between; font-weight: 700; }
+.sub { color: #475569; font-style: italic; margin-bottom: 1px; }
+ul { margin: 1px 0 0 0; padding-left: 14px; }
+li { margin: 1px 0; }
+b.p { color: #0f172a; }
+table { border-collapse: collapse; width: 100%; }
+td { vertical-align: top; padding: 1px 0; }
+td.k { width: 82px; font-weight: 700; color: #334155; }
+a { color: inherit; text-decoration: none; }
+</style></head><body>
+<h1>Juan Segundo Schmid Aguerre</h1>
+<div class="role">Python Backend &amp; AI Engineer</div>
+<div class="contact">Buenos Aires, Argentina · Remote · GMT-3, full overlap with US Eastern hours · English: advanced · Spanish: native<br>
+juanseaguerre@gmail.com · +54 11 3369-0090 · jschmidaguerre.github.io/portfolio-react · github.com/jschmidaguerre · linkedin.com/in/juan-segundo-schmid-aguerre-311b16225</div>
+
+<h2>Summary</h2>
+<div>Backend engineer building production systems in Python and FastAPI, focused on hard third-party integrations, multi-tenant architecture and AI agents that run unattended. I founded Spom Solutions and work on it full time: I designed, built and operate Spom Bridge, a multi-tenant e-invoicing SaaS integrated with Argentina's tax authority (4,479 invoices authorized for 12 companies since March 2026), and Cuadra, an agent that prepares accounting firms' VAT books straight from the tax portal; I also build client products such as Duplicate (web + iOS). Before that, Document-AI automation at a pharma distributor cut operational time by up to 70%. Seeking remote backend / AI roles where the hard part is integration, reliability and data.</div>
+
+<h2>Experience</h2>
+<div class="job"><div class="head"><span>Founder &amp; Lead Engineer — Spom Solutions</span><span>2025 – Present</span></div>
+<div class="sub">AI &amp; software studio · app.spomsolutions.com · contadores.spomsolutions.com</div>
+<ul>
+<li><b class="p">Spom Bridge</b> — multi-tenant e-invoicing and ERP SaaS on FastAPI, PostgreSQL and Redis (Docker, Railway), 40+ domain modules with strict per-tenant isolation; React 18 front-end built end to end.</li>
+<li>Integrated the AFIP/ARCA SOAP web services (WSAA signing, WSFE authorization). The tax API is ambiguous and non-idempotent — solved with per-document idempotency keys, token caching, bounded retries and a reconciliation state machine.</li>
+<li>OAuth2 connectors and signed-webhook consumers for Mercado Libre, Tiendanube, Mercado Pago and banks; an in-app assistant with tools that proposes actions and executes them only after the user confirms.</li>
+<li>Security (JWT, 2FA, CSRF, rate limiting) and quality: 21,000+ automated tests run before every merge, a guard test for every money bug, Sentry observability.</li>
+<li><b class="p">Cuadra</b> — cloud agent that logs into the tax-authority portal with each client's own credentials and prepares the monthly VAT books for an accounting firm's whole portfolio, unattended (Node.js, Puppeteer, PostgreSQL). Each run reports what failed and why; it stops on captchas or locked accounts and never files anything.</li>
+<li><b class="p">Duplicate</b> (client) — product for a creative-industry community: FastAPI backend, React/Vite web app and an iOS app with Capacitor (profiles, matching, chat, monthly brand-brief contests). Plus websites and automations for small businesses.</li>
+</ul></div>
+<div class="job"><div class="head"><span>Automation &amp; AI Developer — Scienza Argentina</span><span>Feb 2025 – 2026</span></div>
+<div class="sub">Pharmaceutical distribution</div>
+<ul>
+<li>Re-architected the pharmacy document-reception pipeline with Document AI and OCR, plus an LLM layer emitting schema-validated JSON consumed directly by enterprise systems.</li>
+<li>Python automations that cut operational time by up to 70%, SAP integration and Flask REST APIs between enterprise systems; Pandas/SQL pipelines feeding executive dashboards.</li>
+</ul></div>
+<div class="job"><div class="head"><span>Functional Analyst — Whirlpool Corporation</span><span>Jan 2024 – Feb 2025</span></div>
+<div class="sub">Fortune 500 · Manufacturing</div>
+<ul><li>Requirements and process design for digital-transformation projects under Agile/Scrum, coordinating IT and business from analysis through go-live.</li></ul></div>
+
+<h2>Selected projects</h2>
+<ul>
+<li><b class="p">OCR + LLM Document Processing</b> — AWS Textract OCR with an LLM layer returning structured JSON. Python, Flask, Next.js.</li>
+<li><b class="p">Automated WordPress Publisher</b> — LLM-generated SEO content published through the WordPress REST API. Python, Groq.</li>
+<li><b class="p">Inventory Management System</b> — role-based access, CRUD and reporting. Java, Spring Boot, SQL, React.</li>
+</ul>
+
+<h2>Technical skills</h2>
+<table>
+<tr><td class="k">Languages</td><td>Python, TypeScript, JavaScript, SQL, Java</td></tr>
+<tr><td class="k">Backend</td><td>FastAPI, Flask, Django, Node.js/Express, SQLAlchemy (async), REST, OAuth2, JWT/2FA, webhooks, SOAP, multi-tenant architecture</td></tr>
+<tr><td class="k">AI &amp; agents</td><td>Claude API (agents, tool use), browser agents (Puppeteer), LLM extraction to structured output, Google Document AI, AWS Textract, Claude Code</td></tr>
+<tr><td class="k">Data</td><td>PostgreSQL, Redis, MongoDB, SQL Server, Pandas, NumPy</td></tr>
+<tr><td class="k">Front-end</td><td>React 18, TypeScript, Vite, Tailwind CSS, Next.js, Capacitor (iOS)</td></tr>
+<tr><td class="k">Infra &amp; QA</td><td>Docker, Railway, Vercel, Supabase, Sentry, Git, Pytest, Vitest</td></tr>
+</table>
+
+<h2>Education</h2>
+<div>Systems Engineering (in progress) &amp; University Technician in Software Development (completed) — UADE, Buenos Aires · 2021 – Present</div>
+</body></html>

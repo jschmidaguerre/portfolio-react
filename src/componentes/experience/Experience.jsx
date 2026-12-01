@@ -4,28 +4,30 @@ import { FaBriefcase } from 'react-icons/fa';
 const experiences = [
   {
     role: 'Founder & Lead Engineer',
-    company: 'Spom Bridge — Spom Solutions',
-    sector: 'Independent SaaS product · Live in production',
+    company: 'Spom Solutions',
+    sector: 'AI & software studio · Spom Bridge, Cuadra and client products',
     period: '2025 — Present',
     live: 'https://app.spomsolutions.com',
     highlights: [
-      'Architected and operate a multi-tenant SaaS in production on FastAPI, PostgreSQL and Redis, containerized with Docker on Railway — 40+ domain modules with strict per-tenant data isolation.',
+      'Spom Bridge: architected and operate a multi-tenant e-invoicing and ERP SaaS on FastAPI, PostgreSQL and Redis, on Docker/Railway — 40+ domain modules with strict per-tenant isolation; 4,479 invoices authorized by the tax authority for 12 companies since March 2026.',
       'Integrated the AFIP/ARCA SOAP web services (WSAA certificate signing, WSFE invoice authorization) so every sale is invoiced with no manual step — solved the non-idempotent tax API with per-document idempotency keys, token caching, bounded retries and a reconciliation state machine.',
       'Built OAuth2 connectors and signed-webhook consumers for Mercado Libre, Tiendanube and Mercado Pago, keeping orders, catalog and payments in sync in near real time.',
-      'Shipped production-grade security — JWT, 2FA, CSRF protection and rate limiting — and held quality with 250+ automated tests, CI gating every merge and Sentry-based observability.',
-      'Built the React 18 + TypeScript front-end end to end, from design system to release.',
+      'Shipped production-grade security — JWT, 2FA, CSRF protection and rate limiting — and hold quality with 21,000+ automated tests run before every merge and Sentry-based observability. Built the React 18 front-end end to end.',
+      'Cuadra: a cloud agent for accounting firms that logs into the tax authority portal with each client’s own credentials and prepares the monthly VAT books for the whole portfolio, unattended. Node.js, Puppeteer, PostgreSQL; stops on captcha or locked accounts and never files anything.',
+      'Duplicate (client): built the product for a creative-industry community — FastAPI backend, React/Vite web app and an iOS app with Capacitor: profiles, matching, chat and monthly brand-brief contests.',
+      'Agency work: websites and automations for small businesses, from scope to deploy.',
     ],
-    tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Docker', 'React', 'TypeScript', 'Sentry'],
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Node.js', 'Puppeteer', 'React', 'Capacitor', 'Sentry'],
   },
   {
     role: 'Automation & AI Developer',
     company: 'Scienza Argentina',
     sector: 'Pharmaceutical distribution',
-    period: 'Feb 2025 — Present',
+    period: 'Feb 2025 — 2026',
     highlights: [
       'Re-architected the pharmacy document-reception pipeline with Document AI & OCR, removing manual data entry from a high-volume, compliance-sensitive process.',
       'Layered an LLM over raw OCR output to raise extraction accuracy and emit schema-validated JSON consumed directly by downstream enterprise systems.',
-      'Built Python automations reducing operational time by up to 70% across business-critical processes.',
+      'Built Python automations that reduced operational time by up to 70% across business-critical processes.',
       'Integrated SAP through Python and shipped Flask REST APIs connecting multiple enterprise systems.',
       'Delivered Pandas/SQL pipelines feeding automated executive dashboards, with measurable ROI presented directly to C-Level stakeholders.',
     ],
@@ -56,7 +58,7 @@ const Experience = () => {
             Where I&apos;ve <span className="gradient-text">shipped</span>
           </h2>
           <p className="mt-4 text-slate-400 max-w-2xl mx-auto">
-            A SaaS I run in production, pharma-grade AI automation, and a Fortune 500 where I
+            My own products in production, pharma-grade AI automation, and a Fortune 500 where I
             learned to start from the business problem.
           </p>
         </div>

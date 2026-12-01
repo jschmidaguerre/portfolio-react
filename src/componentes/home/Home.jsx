@@ -90,8 +90,9 @@ const Home = () => {
               >
                 Spom Bridge
               </a>
-              , a multi-tenant e-invoicing SaaS I architected, shipped and still run solo —
-              front-end, back-end, auth, observability and deploy.
+              , a multi-tenant e-invoicing SaaS I architected, shipped and still run, and of
+              Cuadra, an unattended tax-portal agent for accounting firms — both at Spom Solutions,
+              where I work full time.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -138,8 +139,8 @@ const Home = () => {
               </a>
               <div className="h-5 w-px bg-white/10" />
               <div className="flex items-center gap-6 text-xs font-mono uppercase tracking-wider">
-                <span><span className="text-accent-400">1</span> SaaS shipped &amp; operated solo</span>
-                <span><span className="text-accent-400">250+</span> tests in CI</span>
+                <span><span className="text-accent-400">3</span> products in production</span>
+                <span><span className="text-accent-400">21k+</span> automated tests</span>
                 <span><span className="text-accent-400">70%</span> ops time saved</span>
               </div>
             </div>

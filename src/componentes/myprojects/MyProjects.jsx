@@ -8,11 +8,33 @@ const projects = [
     title: 'Spom Bridge',
     category: 'Multi-tenant SaaS · In production · Built & operated solo',
     description:
-      'An e-invoicing SaaS I architected, built and still run on my own: FastAPI + PostgreSQL + Redis, 40+ domain modules with per-tenant isolation, deployed on Docker/Railway. It authorizes invoices against Argentina’s tax authority over SOAP (WSAA certificate signing, WSFE/CAE) with idempotency keys and a reconciliation state machine, and syncs orders and payments from Mercado Libre, Tiendanube and Mercado Pago via OAuth2 and signed webhooks. 250+ tests gate every merge; Sentry catches what they miss.',
+      'An e-invoicing SaaS I architected, built and still run on my own: FastAPI + PostgreSQL + Redis, 40+ domain modules with per-tenant isolation, deployed on Docker/Railway. It authorizes invoices against Argentina’s tax authority over SOAP (WSAA certificate signing, WSFE/CAE) with idempotency keys and a reconciliation state machine, and syncs orders and payments from Mercado Libre, Tiendanube and Mercado Pago via OAuth2 and signed webhooks. 21,000+ tests run before every merge; Sentry catches what they miss. 4,479 invoices authorized for 12 companies since March 2026.',
     image: `${process.env.PUBLIC_URL}/img/developing.png`,
     tags: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Docker'],
     live: 'https://app.spomsolutions.com',
     liveLabel: 'app.spomsolutions.com',
+    private: true,
+  },
+  {
+    title: 'Cuadra',
+    category: 'AI agent · Accounting firms · In production',
+    description:
+      'A cloud agent that logs into Argentina’s tax-authority portal with each client’s own credentials and prepares the monthly VAT books for an accounting firm’s whole portfolio, unattended. Runs as a web app plus a Chromium worker; every run reports what failed and why, stops on captchas or locked accounts, and never files anything on its own.',
+    image: `${process.env.PUBLIC_URL}/img/terminal.png`,
+    tags: ['Node.js', 'Puppeteer', 'PostgreSQL', 'Express', 'Railway'],
+    live: 'https://contadores.spomsolutions.com',
+    liveLabel: 'contadores.spomsolutions.com',
+    private: true,
+  },
+  {
+    title: 'Duplicate',
+    category: 'Client product · Web & iOS',
+    description:
+      'Built for a creative-industry community: profiles, matching, chat between matches and monthly brand-brief contests. FastAPI backend, React/Vite web app and an iOS app packaged with Capacitor, delivered through Spom Solutions.',
+    image: `${process.env.PUBLIC_URL}/img/developing.png`,
+    tags: ['FastAPI', 'React', 'Vite', 'Capacitor', 'iOS'],
+    live: 'https://app.duplicate.com.ar',
+    liveLabel: 'app.duplicate.com.ar',
     private: true,
   },
   {
@@ -37,7 +59,7 @@ const projects = [
     title: 'Web Scraping & Competitive Intelligence Suite',
     category: 'Automation · Data',
     description:
-      'Selenium-based scraping engines that collect competitive-intelligence data at scale, clean it with Pandas and feed it into executive dashboards — built as part of the automation practice at Scienza.',
+      'Selenium-based scraping engines that collect competitive-intelligence data at scale, clean it with Pandas and feed it into executive dashboards — built as part of my automation work at Scienza.',
     image: `${process.env.PUBLIC_URL}/img/development-4536630_1280.png`,
     tags: ['Python', 'Selenium', 'Pandas', 'Scraping', 'Data'],
     private: true,

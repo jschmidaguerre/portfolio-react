@@ -42,15 +42,15 @@ const services = [
     icon: <HiCpuChip />,
     title: 'Python automation',
     text:
-      'Pipelines that remove manual steps from business-critical workflows — SAP integration, Pandas/SQL transforms and scheduled jobs. Up to 70% operational time saved at Scienza.',
+      'Pipelines that remove manual steps from business-critical workflows — SAP integration, Pandas/SQL transforms and scheduled jobs. Up to 70% operational time saved at a pharma distributor.',
     tags: ['Python', 'Pandas', 'SAP', 'ETL'],
   },
   {
     icon: <HiPresentationChartLine />,
     title: 'Testing & observability',
     text:
-      '250+ automated tests gating every merge, Sentry on the other end, and CI that refuses to ship red. Shipping fast only counts if you find out when it breaks.',
-    tags: ['Pytest', 'CI/CD', 'Sentry', 'Docker'],
+      '21,000+ automated tests run before every merge, Sentry on the other end, and a guard test for every bug that touched money. Shipping fast only counts if you find out when it breaks.',
+    tags: ['Pytest', 'Vitest', 'Sentry', 'Docker'],
   },
 ];
 
