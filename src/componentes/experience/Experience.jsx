@@ -23,7 +23,7 @@ const experiences = [
     role: 'Automation & AI Developer',
     company: 'Scienza Argentina',
     sector: 'Pharmaceutical distribution',
-    period: 'Feb 2025 — 2026',
+    period: 'Feb 2025 — Aug 2026',
     highlights: [
       'Re-architected the pharmacy document-reception pipeline with Document AI & OCR, removing manual data entry from a high-volume, compliance-sensitive process.',
       'Layered an LLM over raw OCR output to raise extraction accuracy and emit schema-validated JSON consumed directly by downstream enterprise systems.',
